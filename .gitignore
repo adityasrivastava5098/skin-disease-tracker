@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+build/
+dist/
+# (Keep .h5 since it's only 11MB and needed for detection)
+# *.h5
+
+# Node
+node_modules/
+.eslintcache
+*.log
+
+# Windows / OS
+Thumbs.db
+Desktop.ini
+
+# Project Specific
+*.rar
+ai_project.rar
+.DS_Store
